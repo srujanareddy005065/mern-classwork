@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-left">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg" alt="Spotify Logo" class="navbar-logo">
+      <nav>
+        <a href="#">Premium</a>
+        <a href="#">Support</a>
+        <a href="#">Download</a>
+      </nav>
+    </div>
+    <div class="navbar-center">
+      <input type="text" placeholder="What do you want to play?" class="navbar-search">
+    </div>
+    <div class="navbar-right">
+      <a href="#">Sign up</a>
+      <a href="#" class="login-btn">Log in</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+<nav class="nav-links">
+  <a href="#"><img src="https://img.icons8.com/ios-filled/24/ffffff/home.png"/> Home</a>
+  <a href="#"><img src="https://img.icons8.com/ios-filled/24/ffffff/search--v1.png"/> Search</a>
+  <a href="#"><img src="https://img.icons8.com/ios-filled/24/ffffff/music-library.png"/> Your Library</a>
+</nav>
+
+<div class="playlist-section">
+  <a href="#">Create Playlist</a>
+  <a href="#">Liked Songs</a>
+</div>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main"><header class="topbar">
+  <h2>Good Afternoon</h2>
+</header>
+<section class="section">
+  <h3>Popular Radio</h3>
+  <div class="grid-section">
+    <div class="card radio" style="background-color: #f1c40f;"> 
+      <span>RADIO</span>
+      <h4>Arijit Singh</h4>
+      <p>With Pritam, KK & more</p>
+    </div>
+    <div class="card radio" style="background-color: #1abc9c;"> 
+      <span>RADIO</span>
+      <h4>KK</h4>
+      <p>With Vishal-Shekhar, Mohit Chauhan</p>
+    </div>
+    <div class="card radio" style="background-color: #e84393;"> 
+      <span>RADIO</span>
+      <h4>Shreya Ghoshal</h4>
+      <p>With Sonu Nigam, Sunidhi Chauhan</p>
+    </div>
+    <div class="card radio" style="background-color: #2ecc71;"> 
+      <span>RADIO</span>
+      <h4>Armaan Malik</h4>
+      <p>With Neha Kakkar, Badshah</p>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <h3>Featured Charts</h3>
+  <div class="grid-section">
+    <div class="card chart-card">
+      <img src="https://i.scdn.co/image/ab67706f000000020b1f5b0a89314b1e85cbef92" alt="Top 50" />
+      <div>
+        <h4>Top 50 - India</h4>
+        <p>India’s top 50 songs</p>
+      </div>
+      <span>▶</span>
+    </div>
+
+    <div class="card chart-card">
+      <img src="https://i.scdn.co/image/ab67706f000000020b1f5b0a89314b1e85cbef92" alt="Top 50" />
+      <div>
+        <h4>Top Global Hits</h4>
+        <p>Trending Worldwide</p>
+      </div>
+      <span>▶</span>
+    </div>
+
+    <div class="card chart-card">
+      <img src="https://i.scdn.co/image/ab67706f00000002c0ea3e02f05d293a0fc26eec" alt="Retro" />
+      <div>
+        <h4>Retro Gold</h4>
+        <p>90s & 2000s Hindi Hits</p>
+      </div>
+      <span>▶</span>
+    </div>
+
+    <div class="card chart-card">
+      <img src="https://i.scdn.co/image/ab67706f00000002d19dba6be0326d8a22f5a9e9" alt="English" />
+      <div>
+        <h4>English Pop</h4>
+        <p>Top global English tracks</p>
+      </div>
+      <span>▶</span>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <h3>Popular Albums & Singles</h3>
+  <div class="grid-section">
+    <div class="card album-card">
+      <img src="https://i.scdn.co/image/ab67616d00001e020fdeb5e6093dc230a22104ac" alt="Album 1" />
+      <p>Animal (2023)</p>
+    </div>
+
+    <div class="card album-card">
+      <img src="https://i.scdn.co/image/ab67616d00001e02b0a49c984b3c21a525b7fa2b" alt="Album 2" />
+      <p>Still Rollin'</p>
+    </div>
+
+    <div class="card album-card">
+      <img src="https://i.scdn.co/image/ab67616d00001e0268e9bc08c776c578b16a4d57" alt="Album 3" />
+      <p>Moosetape</p>
+    </div>
+
+    <div class="card album-card">
+      <img src="https://i.scdn.co/image/ab67616d00001e02f19f111f8ae6fe7538023ac1" alt="Album 4" />
+      <p>Midnights</p>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <h3>Trending Songs</h3>
+  <div class="trending-list">
+    <div class="trending-item">
+      <span class="rank">1</span>
+      <img src="https://i.scdn.co/image/ab67616d00004851975dfff9d5f94d0f681df04f" alt="Heeriye">
+      <div class="song-info">
+        <p class="title">Heeriye</p>
+        <p class="artist">Arijit Singh</p>
+      </div>
+    </div>
+
+    <div class="trending-item">
+      <span class="rank">2</span>
+      <img src="https://i.scdn.co/image/ab67616d000048512db1231214f8c44185733254" alt="Kesariya">
+      <div class="song-info">
+        <p class="title">Kesariya</p>
+        <p class="artist">Arijit Singh</p>
+      </div>
+    </div>
+
+    <div class="trending-item">
+      <span class="rank">3</span>
+      <img src="https://i.scdn.co/image/ab67616d0000485107fa01aa99eb2d73d5dbddd1" alt="Pasoori">
+      <div class="song-info">
+        <p class="title">Pasoori</p>
+        <p class="artist">Ali Sethi</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+  <h3>Popular Artists</h3>
+  <div class="artists-grid">
+    <div class="artist">
+      <img src="https://i.scdn.co/image/ab6761610000e5eb4b7aa3d3b3c2d3a8e3a3b7d6" alt="Arijit Singh">
+      <p>Arijit Singh</p>
+    </div>
+    <div class="artist">
+      <img src="https://i.scdn.co/image/ab6761610000e5ebb3e3ed56960ccfe3f8b112a7" alt="Shreya Ghoshal">
+      <p>Shreya Ghoshal</p>
+    </div>
+    <div class="artist">
+      <img src="https://i.scdn.co/image/ab6761610000e5ebff6a6efb28e471f3bd4e3f00" alt="Sid Sriram">
+      <p>Sid Sriram</p>
+    </div>
+    <div class="artist">
+      <img src="https://i.scdn.co/image/ab6761610000e5ebfb3a2d1fce4db85a2e089c34" alt="Anirudh">
+      <p>Anirudh</p>
+    </div>
+    <div class="artist">
+      <img src="https://i.scdn.co/image/ab6761610000e5eb8c4f26b68161e51d7ba1bfbf" alt="KK">
+      <p>KK</p>
+    </div>
+  </div>
+</section>
+
+<section class="cards-grid">
+  <div class="card">
+    <img src="https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228" alt="Album 1">
+    <span>Liked Songs</span>
+  </div>
+  <div class="card">
+    <img src="https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228" alt="Album 2">
+    <span>Peaceful Piano</span>
+  </div>
+  <div class="card">
+    <img src="https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228" alt="Album 3">
+    <span>Chill Hits</span>
+  </div>
+</section>
+
+      <!-- Main content like albums, cards etc. -->
+    </div>
+  </div>
+<footer class="main-footer">
+  <div class="footer-columns">
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Jobs</a></li>
+        <li><a href="#">For the Record</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Communities</h4>
+      <ul>
+        <li><a href="#">For Artists</a></li>
+        <li><a href="#">Developers</a></li>
+        <li><a href="#">Advertising</a></li>
+        <li><a href="#">Investors</a></li>
+        <li><a href="#">Vendors</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Useful links</h4>
+      <ul>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">Free Mobile App</a></li>
+        <li><a href="#">Popular by Country</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Spotify Plans</h4>
+      <ul>
+        <li><a href="#">Premium Individual</a></li>
+        <li><a href="#">Premium Duo</a></li>
+        <li><a href="#">Premium Family</a></li>
+        <li><a href="#">Premium Student</a></li>
+        <li><a href="#">Spotify Free</a></li>
+      </ul>
+    </div>
+    <div class="footer-socials">
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png" alt="Instagram" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" /></a>
+      <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" /></a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Spotify AB</p>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
